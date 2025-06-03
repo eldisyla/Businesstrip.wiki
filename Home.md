@@ -59,7 +59,59 @@ Das Projekt muss bis am 24.07.2025 abgeschlossen sein, inklusive Abgabe im GitHu
 - GitHub-Doku abschließen (Wiki)
 - Funktionstests durchführen
 
+## Ziel definieren - Lösungsweg bestimmen - Arbeitsplan erstellen 
 
+Das Hauptziel des Projekts ist die Entwicklung einer funktionalen Webapplikation zur Verwaltung von Business Trips und Meetings. Priorität hat dabei die korrekte Umsetzung aller CRUD-Funktionen, eine benutzerfreundliche Oberfläche und Backend.
+Als Ressourcen stehen uns React, Java Spring Boot, Postman, GitHub und die bereitgestellten Dokumente zur Verfügung. Zusätzlich erhalten wir bei Bedarf Unterstützung von Lehrpersonen.
+Wir arbeiten zu zweit und verwenden Tools wie VS Code, Browser, GitHub und Postman. Die Projektlaufzeit geht bis zum 24.07.2025, was eine realistische Zeitplanung ermöglicht.
+Eine Reservephase ist für den 17.06.2025 eingeplant, um Fehlerbehebungen, Designanpassungen und finale Überprüfungen durchzuführen. 
+
+## Checkboxen P-Planen
+
+Prioritäten des Auftrags
+1. Umsetzung der Funktionalität (CRUD)
+2. Klare und nutzerfreundliche Oberfläche
+3. Korrekte Backend-Logik und Datenbankverbindung
+4. Zusammenspiel zwischen Frontend und Backend
+
+---
+
+### 🧰 Voraussetzungen und Ressourcen
+
+- **Technologien:** React (Frontend), Java Spring Boot (Backend)
+- **Hilfsmittel:** Postman, GitHub Pages
+- **Dokumente:** Projektdokumentation (PDFs), Frontend- und Backend-Vorlagen
+- **Unterstützung:** Lehrpersonen
+
+---
+
+### 🧱 Material-, Infrastruktur-, Personal- und Zeitbedarf
+
+- **Material:** Laptop, Internetzugang, GitHub-Konto
+- **Infrastruktur:** VS Code, Browser, Postman, GitHub
+- **Personal:** 2 Personen
+- **Zeit:** Bis zum 24.07.2025 (Abgabe)
+
+---
+
+### ⏳ Zeitliche Planung realistisch?
+
+Ja, die Planung ist realistisch. Es steht genügend Zeit zur Verfügung und wir arbeiten zu zweit.
+
+---
+
+### 🧯 Reservezeit eingeplant?
+
+Ja, am **17.06.2025** ist Reservezeit vorgesehen – z. B. für Bugfixing, Designanpassungen und weitere Bearbeitungen, um am 24.06.2025 abgabebereit zu sein.
+
+---
+
+### 🧪 Prüfkriterien
+
+- Alle CRUD-Operationen funktionieren
+- Frontend und Backend laufen korrekt zusammen
+- Datenmodell ist vollständig (BusinessTrip & Meeting)
+- Dokumentation im GitHub-Wiki ist vollständig
 
 
 
