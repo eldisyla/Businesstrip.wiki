@@ -94,7 +94,7 @@ Ja, die Planung ist realistisch. Es steht genügend Zeit zur Verfügung und wir 
 
 **Reservezeit eingeplant?**
 
-Ja, am **17.06.2025** ist Reservezeit vorgesehen – z. B. für Bugfixing, Designanpassungen und weitere Bearbeitungen, um am 24.06.2025 abgabebereit zu sein.
+Ja, am **17.06.2025** ist Reservezeit vorgesehen – zum Beispiel für Bugfixing, Designanpassungen und weitere Bearbeitungen, um am 23.06.2025 abgabebereit zu sein.
 
 **Prüfkriterien**
 
