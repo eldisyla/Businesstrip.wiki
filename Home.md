@@ -121,6 +121,41 @@ Wichtige Entscheidungen:
 Alle Entscheidungen basierten auf dem Ziel, möglichst viel zu lernen, die IPERKA-Schritte anzuwenden und ein funktionierendes Endprodukt abzugeben.
 
 
+## Checkboxen E-Entscheiden
+
+**Sind Kompetenzen und Entscheidungswege klar?**  
+  Ja, wir haben früh festgelegt, wer welche Aufgaben übernimmt.
+
+**Wer ist für den Entscheid zuständig und wie wird der Entscheid begründet?**  
+  Wir entscheiden gemeinsam im Team und begründen alles mit Aufwand, Wissen und Ziel.
+
+**Halten sich alle an die Vereinbarungen?**  
+  Ja, alle Abmachungen wurden eingehalten.
+
+**Ist akzeptiert und kommuniziert, welcher Weg eingeschlagen wird?**  
+  Ja, wir haben uns gemeinsam auf React und Spring Boot geeinigt.
+
+**Ist das Argumentarium erstellt und kommuniziert?**  
+  Ja, wir haben unsere Entscheidungen begründet und dokumentiert.
+
+**Welche Kriterien sind für die Entscheidung ausschlaggebend?**  
+  Verständlichkeit, technische Umsetzbarkeit und Vorgaben.
+
+**Sind der eingeschlagene Weg und das avisierte Ziel noch richtig?**  
+  Ja, der Weg passt weiterhin zum Projektziel.
+
+**Stimmen die Teilentscheide mit dem Gesamtziel überein?**  
+  Ja, alles wurde auf das Gesamtziel abgestimmt.
+
+**Sind die Abmachungen verhältnismässig und angepasst, verstanden und verinnerlicht?**  
+  Ja, die Aufgabenverteilung war fair und klar.
+
+**Stimmen die definierten Abläufe mit der Realität überein?**  
+  Ja, unser Zeitplan war realistisch und durchführbar.
+
+**Werden die Ressourcen optimal eingesetzt?**  
+  Ja, wir nutzen alle Tools und die Teamarbeit effizient.
+
 
 
 
