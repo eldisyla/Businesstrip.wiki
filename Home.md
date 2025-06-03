@@ -68,45 +68,35 @@ Eine Reservephase ist für den 17.06.2025 eingeplant, um Fehlerbehebungen, Desig
 
 ## Checkboxen P-Planen
 
-Prioritäten des Auftrags
+**Prioritäten des Auftrags**
 1. Umsetzung der Funktionalität (CRUD)
 2. Klare und nutzerfreundliche Oberfläche
 3. Korrekte Backend-Logik und Datenbankverbindung
 4. Zusammenspiel zwischen Frontend und Backend
 
----
-
-### 🧰 Voraussetzungen und Ressourcen
+**Voraussetzungen und Ressourcen**
 
 - **Technologien:** React (Frontend), Java Spring Boot (Backend)
 - **Hilfsmittel:** Postman, GitHub Pages
 - **Dokumente:** Projektdokumentation (PDFs), Frontend- und Backend-Vorlagen
 - **Unterstützung:** Lehrpersonen
 
----
-
-### 🧱 Material-, Infrastruktur-, Personal- und Zeitbedarf
+**Material-, Infrastruktur-, Personal- und Zeitbedarf**
 
 - **Material:** Laptop, Internetzugang, GitHub-Konto
 - **Infrastruktur:** VS Code, Browser, Postman, GitHub
 - **Personal:** 2 Personen
-- **Zeit:** Bis zum 24.07.2025 (Abgabe)
+- **Zeit:** Bis zum 23.07.2025 (Abgabe)
 
----
-
-### ⏳ Zeitliche Planung realistisch?
+**Zeitliche Planung realistisch?**
 
 Ja, die Planung ist realistisch. Es steht genügend Zeit zur Verfügung und wir arbeiten zu zweit.
 
----
-
-### 🧯 Reservezeit eingeplant?
+**Reservezeit eingeplant?**
 
 Ja, am **17.06.2025** ist Reservezeit vorgesehen – z. B. für Bugfixing, Designanpassungen und weitere Bearbeitungen, um am 24.06.2025 abgabebereit zu sein.
 
----
-
-### 🧪 Prüfkriterien
+**Prüfkriterien**
 
 - Alle CRUD-Operationen funktionieren
 - Frontend und Backend laufen korrekt zusammen
