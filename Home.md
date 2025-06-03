@@ -106,6 +106,19 @@ Ja, am **17.06.2025** ist Reservezeit vorgesehen zum Beispiel für Bugfixing, De
 
 # E-Entscheiden
 
+Nach der Informations- und Planungsphase haben wir bewusst entschieden, unser Projekt mit dem **Technologie-Stack React + Spring Boot** umzusetzen. Dieser wurde sowohl im Unterricht behandelt als auch durch passende Vorlagen gestützt, was uns die Arbeit erleichtert hat.
+
+Wir entschieden uns für eine klare Arbeitsteilung:
+- Eine Person kümmert sich primär um das **Frontend mit React**, insbesondere um die Formulare, das Layout und die Anbindung an das Backend.
+- Die andere Person übernimmt das **Backend mit Spring Boot**, modelliert die Entitäten (BusinessTrip, Meeting) und stellt die REST-API zur Verfügung.
+
+Wichtige Entscheidungen:
+- **React** wurde gewählt, da es uns eine komponentenbasierte und moderne UI ermöglicht.
+- **Spring Boot** wurde gewählt, da es eine etablierte Lösung für REST-Backends bietet, insbesondere mit JPA und Repository-Schnittstellen.
+- Die API wurde getestet mit **Postman**, und das Frontend wurde mit `fetch` angebunden.
+- Für beide Projekte wurden die offiziellen Vorlagen aus dem Unterricht verwendet und angepasst.
+
+Alle Entscheidungen basierten auf dem Ziel, möglichst viel zu lernen, die IPERKA-Schritte anzuwenden und ein funktionierendes Endprodukt abzugeben.
 
 
 
