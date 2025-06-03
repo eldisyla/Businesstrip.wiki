@@ -1,0 +1,2 @@
+# Informieren
+Wir haben den Auftrag erhalten, eine Webanwendung zu erstellen, mit der man Geschäftsreisen und Meetings verwalten kann. Die App sollte CRUD-Funktionalitäten haben und als Lernprojekt dienen. Ich habe mir Informationen aus dem Unterricht, Vorlagen und Gesprächen mit der Lehrperson geholt. Die Aufgabe war klar und verständlich.
