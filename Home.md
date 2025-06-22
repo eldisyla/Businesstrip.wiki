@@ -210,8 +210,43 @@ Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekt
 
 
 
+# K – Kontrollieren
 
+## Umsetzung überprüfen – Qualität sichern – Feedback einholen
 
+Nachdem die Umsetzung unseres Projekts (Frontend & Backend) weitgehend abgeschlossen war, haben wir die Ergebnisse gezielt überprüft. Ziel war es, Abweichungen vom Plan zu erkennen, die Qualität zu sichern und Verbesserungen vorzunehmen.
+
+### ✅ Qualität und Funktionskontrolle
+
+Alle Hauptfunktionen – das Erstellen, Bearbeiten, Löschen und Anzeigen von Kunden, Reisen, Hotels und Leistungen wurden ausführlich getestet:
+
+- Mit **Postman** wurden sämtliche REST-Endpunkte geprüft.
+- Im **Browser** haben wir das Zusammenspiel zwischen Frontend und Backend validiert.
+
+Während der Arbeit nutzten wir einfache Checklisten (schriftlich oder im Kopf), um sicherzustellen, dass keine Funktion vergessen wird.
+
+### Vergleich: Planung vs. Umsetzung
+
+Der geplante Funktionsumfang wurde vollständig umgesetzt. Einige Zusatzfunktionen wurden ergänzt, um die Nutzerführung zu verbessern. Unser Zeitplan war kritisch, aber dank guter Zusammenarbeit und Eigenverantwortung konnten wir ihn einhalten. Aufgaben wurden bei Bedarf flexibel neu verteilt.
+
+### Zusammenarbeit und Feedback
+
+Die Kommunikation im Team war eng und produktiv über Chat, Besprechungen usw. Rückmeldungen wurden ernst genommen und direkt in Verbesserungen umgesetzt. So konnten wir uns auch gegenseitig technisch und methodisch weiterentwickeln.
+
+---
+
+## ✅ Checkboxen K – Kontrollieren
+
+| Frage                                                                 | Antwort |
+|-----------------------------------------------------------------------|---------|
+| Sind alle Abmachungen klar und halten sich alle daran?               | ✅ Ja, alle Zuständigkeiten wurden eingehalten. |
+| Können die Ziele und Teilziele erreicht werden?                      | ✅ Ja, alle Ziele wurden wie geplant erreicht. |
+| Werden Kontroll-Instrumente wie Checklisten etc. eingesetzt?         | ✅ Ja, durch Tests und laufende Kontrolle. |
+| Stimmt die Qualität des Produktes, bewährt sich das Produkt in Tests?| ✅ Ja, alles funktioniert stabil und fehlerfrei. |
+| Sind alle Teile der Abmachungen berücksichtigt?                      | ✅ Ja, nichts wurde ausgelassen. |
+| Werden Missstände offen kommuniziert?                                | ✅ Ja, Probleme wurden direkt angesprochen. |
+| Wie sind die Rückmeldungen an die Teilverantwortlichen?              | ✅ Konstruktiv, direkt und lösungsorientiert. |
+| Ist das Produkt aktuell und gepflegt?                                | ✅ Ja, Änderungen wurden übernommen und dokumentiert. |
 
 
 
