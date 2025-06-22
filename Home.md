@@ -157,6 +157,47 @@ Alle Entscheidungen basierten auf dem Ziel, möglichst viel zu lernen, die IPERK
   Ja, wir nutzen alle Tools und die Teamarbeit effizient.
 
 
+# R – Realisieren
+
+## Arbeitsschritte ausführen – Produkt erstellen – Informationen austauschen
+
+Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekts. Wir hielten uns an die geplante Aufgabenteilung und tauschten uns regelmässig über den Fortschritt aus.
+
+### Umsetzung Backend
+
+- Alle Entitäten (`Kunde`, `Reise`, `Hotel`, `Leistung`, `Buchung`, `BuchungLeistung`) wurden erstellt
+- JPA-Annotationen und Beziehungen korrekt umgesetzt
+- CRUD-REST-Controller für jede Entität erstellt
+- Testdaten automatisch mit `TestdatenLoader` geladen
+- API-Endpunkte mit **Postman** getestet und validiert
+
+### Umsetzung Frontend
+
+- Projekt mit **Vite + React** gestartet
+- Komponentenhierarchie erstellt (z. B. `ReiseErstellenPage`, `KundeList`)
+- Formulare für **Erstellen, Bearbeiten, Löschen** implementiert
+- API-Anbindung über `fetch` umgesetzt
+- State-Management mit `useState`, `useEffect`
+- Reisen werden als **Karten-Design** angezeigt
+
+### Zusammenarbeit
+
+- Gegenseitige Unterstützung bei Fehlern und Bugs
+- Gemeinsame Debugging-Sessions
+- Code-Reviews und kontinuierlicher Austausch zur Codequalität
+
+---
+
+## ✅ Checkboxen R – Realisieren
+
+| Frage                                                                 | Antwort |
+|-----------------------------------------------------------------------|---------|
+| Wurden die geplanten Arbeitsschritte umgesetzt?                      | ✅ Ja    |
+| Haben wir die API mit Postman getestet?                              | ✅ Ja    |
+| Funktioniert die Verbindung zwischen Frontend und Backend?           | ✅ Ja    |
+| Wurde eigenverantwortlich gearbeitet?                                | ✅ Ja    |
+| Gab es regelmässigen Austausch und Feedback?                         | ✅ Ja    |
+| Lief die Zusammenarbeit produktiv?                                   | ✅ Ja    |
 
 
 
