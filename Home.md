@@ -5,7 +5,6 @@
 Wir entwickeln eine Webapp zur Verwaltung von Geschäftsreisen und Meetings. Sie wird nicht produktiv genutzt, sondern dient zur Übung mit React (Frontend) und Spring Boot (Backend).
 Alle nötigen Informationen stammen aus dem Unterricht, Projektunterlagen und gemeinsamen Absprachen.
 
-### ✅ Checkboxen I – Informieren
 ## ✅ Checkboxen I – Informieren
 
 **Wie lautet der Auftrag oder die Aufgabe?**  
@@ -63,7 +62,7 @@ Als Ressourcen stehen uns React, Java Spring Boot, Postman, GitHub und die berei
 Wir arbeiten zu zweit und verwenden Tools wie VS Code, Browser, GitHub und Postman. Die Projektlaufzeit geht bis zum 24.07.2025, was eine realistische Zeitplanung ermöglicht.
 Eine Reservephase ist für den 17.06.2025 eingeplant, um Fehlerbehebungen, Designanpassungen und finale Überprüfungen durchzuführen. 
 
-## Checkboxen P-Planen
+## ✅ Checkboxen P-Planen
 
 **Prioritäten des Auftrags**
 1. Umsetzung der Funktionalität (CRUD)
@@ -118,7 +117,7 @@ Wichtige Entscheidungen:
 Alle Entscheidungen basierten auf dem Ziel, möglichst viel zu lernen, die IPERKA-Schritte anzuwenden und ein funktionierendes Endprodukt abzugeben.
 
 
-## Checkboxen E-Entscheiden
+## ✅ Checkboxen E-Entscheiden
 
 **Sind Kompetenzen und Entscheidungswege klar?**  
   Ja, wir haben früh festgelegt, wer welche Aufgaben übernimmt.
@@ -188,22 +187,22 @@ Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekt
 ## ✅ Checkboxen R – Realisieren
 
 **Wurden die geplanten Arbeitsschritte umgesetzt?**  
-✅ Ja, wir konnten alle im Zeitplan festgelegten Aufgaben umsetzen, inklusive Datenmodellierung, API-Anbindung und Frontend-Funktionen.
+  Ja, wir konnten alle im Zeitplan festgelegten Aufgaben umsetzen, inklusive Datenmodellierung, API-Anbindung und Frontend-Funktionen.
 
 **Haben wir die API mit Postman getestet?**  
-✅ Ja, sämtliche Endpunkte wurden mit Postman geprüft. So konnten wir sicherstellen, dass alle CRUD-Operationen korrekt funktionieren.
+  Ja, sämtliche Endpunkte wurden mit Postman geprüft. So konnten wir sicherstellen, dass alle CRUD-Operationen korrekt funktionieren.
 
 **Funktioniert die Verbindung zwischen Frontend und Backend?**  
-✅ Ja, das React-Frontend kommuniziert erfolgreich mit dem Spring Boot-Backend über die REST-API.
+  Ja, das React-Frontend kommuniziert erfolgreich mit dem Spring Boot-Backend über die REST-API.
 
 **Wurde eigenverantwortlich gearbeitet?**  
-✅ Ja, jeder im Team hat seine Aufgaben selbstständig übernommen und bei Bedarf zusätzliche Zeit investiert, um Probleme zu lösen.
+  Ja, jeder im Team hat seine Aufgaben selbstständig übernommen und bei Bedarf zusätzliche Zeit investiert, um Probleme zu lösen.
 
 **Gab es regelmässigen Austausch und Feedback?**  
-✅ Ja, wir standen über Discord und im Unterricht in ständigem Kontakt und haben bei Fehlern oder Fragen sofort Rückmeldung erhalten.
+  Ja, wir standen über Discord und im Unterricht in ständigem Kontakt und haben bei Fehlern oder Fragen sofort Rückmeldung erhalten.
 
 **Lief die Zusammenarbeit produktiv?**  
-✅ Ja, wir haben uns gut ergänzt, Aufgaben fair aufgeteilt und konnten gegenseitig voneinander lernen.
+  Ja, wir haben uns gut ergänzt, Aufgaben fair aufgeteilt und konnten gegenseitig voneinander lernen.
 
 
 
