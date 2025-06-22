@@ -323,7 +323,37 @@ Insgesamt war das Projekt eine sehr lehrreiche Erfahrung, bei der wir sowohl fac
 
 
 
+# Use Case Stories – BusinessTrips WebApp
 
+### Reise erfassen
+Als Benutzer
+möchte ich eine neue Geschäftsreise erstellen können,
+damit ich geplante Reisen erfassen und verwalten kann.
+
+### Kunde hinzufügen
+Als Benutzer
+möchte ich einen neuen Kunden anlegen,
+damit ich ihn später einer Reise zuordnen kann.
+
+### Hotel auswählen
+Als Benutzer
+möchte ich bei der Reise ein Hotel auswählen,
+damit die Unterkunft zur Reise gespeichert wird.
+
+### Mitreisende zur Reise hinzufügen
+Als Benutzer
+möchte ich Mitreisende zur Reise hinzufügen können,
+damit ich angeben kann, wer an der Reise teilnimmt.
+
+### Leistungen auswählen
+Als Benutzer
+möchte ich verschiedene Leistungen (zum Beispiel Flugticket, Zug, Limousine) zur Reise hinzufügen,
+damit alle Reisebestandteile erfasst sind.
+
+### Gesamtkosten anzeigen
+Als Benutzer
+möchte ich den Gesamtpreis der Reise sehen,
+damit ich sofort weiss, wie viel die Reise kostet (inkl. Hotel & Leistungen).
 
 
 
