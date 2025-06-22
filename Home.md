@@ -281,7 +281,7 @@ Für zukünftige Projekte haben wir gelernt:
 ✅ Frühere Tests und mehr technische Doku würden die Entwicklung noch flüssiger machen.
 
 **Wie war der Umgang im Team? Die eigene Organisation?**  
-✅ Sehr gut – wir haben regelmäßig kommuniziert und uns gegenseitig unterstützt.
+✅ Sehr gut – wir haben regelmässig kommuniziert und uns gegenseitig unterstützt.
 
 **Was machen wir nächstes Mal anders oder besser?**  
 ✅ Mehr automatisierte Tests und evtl. kleinere Komponentenstruktur im Frontend.
@@ -290,7 +290,7 @@ Für zukünftige Projekte haben wir gelernt:
 ✅ Ja, sowohl technische Skills als auch Teamorganisation konnten gestärkt werden.
 
 **Wie werden die Verantwortlichkeiten beim nächsten Mal gehandhabt?**  
-✅ Klare Zuweisung im Voraus mit regelmäßigem Check-in hat sich bewährt und bleibt bestehen.
+✅ Klare Zuweisung im Voraus mit regelmässigem Check-in hat sich bewährt und bleibt bestehen.
 
 **Informations- und Wissensmanagement?**  
 ✅ Die Nutzung von GitHub und mündlichem Austausch war hilfreich, aber wir werden nächstes Mal Notizen strukturierter erfassen.
