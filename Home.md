@@ -6,15 +6,25 @@ Wir entwickeln eine Webapp zur Verwaltung von Geschäftsreisen und Meetings. Sie
 Alle nötigen Informationen stammen aus dem Unterricht, Projektunterlagen und gemeinsamen Absprachen.
 
 ### ✅ Checkboxen I – Informieren
+## ✅ Checkboxen I – Informieren
 
-| Frage                                                 | Antwort |
-|-------------------------------------------------------|---------|
-| Wie lautet der Auftrag oder die Aufgabe?              | ✅ Eine Webapp zur Verwaltung von Geschäftsreisen (CRUD). |
-| Ist die Aufgabenstellung klar?                        | ✅ Ja, wurde im Unterricht und durch Projektunterlagen klar kommuniziert. |
-| Wozu dient das Produkt?                               | ✅ Zur Übung und Verwaltung von Geschäftsreisen. |
-| Wer soll damit arbeiten?                              | ✅ Es dient ausschliesslich Lernzwecken und wird nicht produktiv genutzt. |
-| Wozu soll es genutzt werden?                          | ✅ Zur Planung, Übersicht und Verwaltung von Business Trips. |
-| Bis wann muss die Aufgabe erfüllt sein?               | ✅ Bis zum 24.07.2025 inkl. Abgabe im GitHub-Repository. |
+**Wie lautet der Auftrag oder die Aufgabe?**  
+  Eine Webapp zur Verwaltung von Geschäftsreisen (CRUD).
+
+**Ist die Aufgabenstellung klar?**  
+  Ja, wurde im Unterricht und durch Projektunterlagen klar kommuniziert. 
+
+**Wozu dient das Produkt?**  
+  Das Produkt dient als Lernprojekt zur Übung mit React und Spring Boot und simuliert eine reale Geschäftsreiseverwaltung.
+
+**Wer soll damit arbeiten?**  
+  Das Projekt wird nicht produktiv verwendet, sondern dient nur der internen Schulung. Es gibt keine echten Nutzer.
+
+**Wozu soll es genutzt werden?**  
+  Die App wird zur Übung verwendet, um Programmierlogik, Datenmodellierung und Webentwicklung zu festigen.
+
+**Bis wann muss die Aufgabe erfüllt sein?**  
+  Der Abgabetermin ist der 24.07.2025 – bis dahin soll das Projekt inklusive Dokumentation im GitHub-Wiki fertig sein.
 
 
 # P-Planen
