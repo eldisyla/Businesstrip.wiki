@@ -165,7 +165,7 @@ Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekt
 
 ### Umsetzung Backend
 
-- Alle Entitäten (`Kunde`, `Reise`, `Hotel`, `Leistung`, `Buchung`, `BuchungLeistung`) wurden erstellt
+- Alle Entitäten (`Kunde`, `Reise`, `Hotel`, `Leistung`, `Buchung`, `usw.`) wurden erstellt
 - JPA-Annotationen und Beziehungen korrekt umgesetzt
 - CRUD-REST-Controller für jede Entität erstellt
 - Testdaten automatisch mit `TestdatenLoader` geladen
@@ -174,7 +174,7 @@ Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekt
 ### Umsetzung Frontend
 
 - Projekt mit **Vite + React** gestartet
-- Komponentenhierarchie erstellt (z. B. `ReiseErstellenPage`, `KundeList`)
+- Komponentenhierarchie erstellt (zum Beipsiel. `ReiseErstellenPage`, `KundeList`)
 - Formulare für **Erstellen, Bearbeiten, Löschen** implementiert
 - API-Anbindung über `fetch` umgesetzt
 - State-Management mit `useState`, `useEffect`
@@ -190,62 +190,23 @@ Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekt
 
 ## ✅ Checkboxen R – Realisieren
 
-| Frage                                                                 | Antwort |
-|-----------------------------------------------------------------------|---------|
-| Wurden die geplanten Arbeitsschritte umgesetzt?                      | ✅ Ja    |
-| Haben wir die API mit Postman getestet?                              | ✅ Ja    |
-| Funktioniert die Verbindung zwischen Frontend und Backend?           | ✅ Ja    |
-| Wurde eigenverantwortlich gearbeitet?                                | ✅ Ja    |
-| Gab es regelmässigen Austausch und Feedback?                         | ✅ Ja    |
-| Lief die Zusammenarbeit produktiv?                                   | ✅ Ja    |
+**Wurden die geplanten Arbeitsschritte umgesetzt?**  
+✅ Ja, wir konnten alle im Zeitplan festgelegten Aufgaben umsetzen, inklusive Datenmodellierung, API-Anbindung und Frontend-Funktionen.
 
+**Haben wir die API mit Postman getestet?**  
+✅ Ja, sämtliche Endpunkte wurden mit Postman geprüft. So konnten wir sicherstellen, dass alle CRUD-Operationen korrekt funktionieren.
 
+**Funktioniert die Verbindung zwischen Frontend und Backend?**  
+✅ Ja, das React-Frontend kommuniziert erfolgreich mit dem Spring Boot-Backend über die REST-API.
 
+**Wurde eigenverantwortlich gearbeitet?**  
+✅ Ja, jeder im Team hat seine Aufgaben selbstständig übernommen und bei Bedarf zusätzliche Zeit investiert, um Probleme zu lösen.
 
+**Gab es regelmässigen Austausch und Feedback?**  
+✅ Ja, wir standen über Discord und im Unterricht in ständigem Kontakt und haben bei Fehlern oder Fragen sofort Rückmeldung erhalten.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Lief die Zusammenarbeit produktiv?**  
+✅ Ja, wir haben uns gut ergänzt, Aufgaben fair aufgeteilt und konnten gegenseitig voneinander lernen.
 
 
 
