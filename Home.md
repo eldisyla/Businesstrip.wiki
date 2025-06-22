@@ -253,19 +253,38 @@ Nach Abschluss unseres Projekts zur Geschäftsreise-Verwaltung haben wir uns Zei
 - Haben wir unser Ziel erreicht?
 - Wie verlief die Zusammenarbeit?
 - Was würden wir beim nächsten Projekt anders machen?
+### ✅ Projektergebnis
+
+Unser Ziel war die Entwicklung einer funktionierenden Webapplikation zur Verwaltung von Geschäftsreisen mit React (Frontend) und Spring Boot (Backend). Dieses Ziel haben wir erreicht:
+
+- Alle CRUD-Funktionen für Reisen, Kunden, Hotels, Leistungen und Buchungen funktionieren.
+- Die REST-API ist stabil, das Frontend kommuniziert korrekt mit dem Backend.
+- Design und Benutzerführung wurden benutzerfreundlich und übersichtlich gestaltet.
+- Das Datenmodell ist vollständig, und die Beziehungen sind korrekt umgesetzt.
+
+Zudem haben wir den geplanten Zeitrahmen eingehalten, regelmäßig getestet und die Doku gepflegt. Auch kleinere Zusatzfunktionen (wie Kartenansicht für Reisen oder Filterfunktionen) wurden erfolgreich umgesetzt.
 
 ### Erkenntnisse und Reflexion
 
 Das Produkt funktioniert wie geplant – alle CRUD-Funktionen sind vollständig umgesetzt und getestet. Die Oberfläche ist intuitiv und alle Entitäten lassen sich wie gewünscht verwalten.
 
-Auch der Projektverlauf war strukturiert. Trotz kleiner Herausforderungen (z. B. Fehler beim Verbinden von Frontend und Backend oder JSON-Problemen bei Entitäten) konnten wir alle Probleme eigenständig oder im Team lösen.
+Auch der Projektverlauf war strukturiert. Trotz kleiner Herausforderungen (zum Beispiel. Fehler beim Verbinden von Frontend und Backend oder JSON-Problemen bei Entitäten) konnten wir alle Probleme eigenständig oder im Team lösen.
 
 Die Zusammenarbeit im Team war durchgehend konstruktiv und respektvoll. Wir haben offen kommuniziert, unsere Stärken eingebracht und flexibel reagiert, wenn Anpassungen notwendig waren.
 
-Für zukünftige Projekte haben wir gelernt:
-- Noch klarer Aufgaben zu trennen
-- Früher Tests durchzuführen
-- Dokumentation parallel zur Umsetzung zu pflegen
+### Rückblick
+
+Wir konnten vieles anwenden, was wir im Unterricht gelernt haben von der Datenmodellierung über API-Design bis hin zu React-Komponenten mit `useState` und `useEffect`.  
+Herausfordernd waren teilweise die korrekte Implementierung von JPA-Annotationen, das Mapping der Entitäten und die Fehlerbehebung im Zusammenspiel von Frontend und Backend. Diese Schwierigkeiten haben wir aber durch Eigeninitiative, gegenseitige Unterstützung und Nachforschung gut gemeistert.
+
+### Weiterentwicklung
+
+- Für zukünftige Projekte möchten wir **mehr automatisierte Tests** einsetzen (z. B. mit JUnit oder React Testing Library).
+- Auch **strukturierteres Styling** mit einem einheitlichen CSS-Framework (z. B. Tailwind oder Material UI) wäre hilfreich.
+- Die Dokumentation im Wiki könnte bei einem grösseren Projekt noch strukturierter und technischer ausfallen.
+
+Insgesamt war das Projekt eine sehr lehrreiche Erfahrung, bei der wir sowohl fachlich als auch im Bereich Zusammenarbeit und Selbstorganisation viel gelernt haben.
+
 
 ---
 
