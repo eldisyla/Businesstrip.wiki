@@ -244,6 +244,59 @@ Die Kommunikation im Team war eng und produktiv über Chat, Besprechungen usw. R
 | Wie sind die Rückmeldungen an die Teilverantwortlichen?              | ✅ Konstruktiv, direkt und lösungsorientiert. |
 | Ist das Produkt aktuell und gepflegt?                                | ✅ Ja, Änderungen wurden übernommen und dokumentiert. |
 
+# ✅ A – Auswerten
+
+## Reflexion über Produkt, Prozess und Zusammenarbeit
+
+Nach Abschluss unseres Projekts zur Geschäftsreise-Verwaltung haben wir uns Zeit genommen, um das Resultat, den Ablauf und unsere Teamarbeit zu reflektieren. Dabei standen folgende Punkte im Fokus:
+
+- Haben wir unser Ziel erreicht?
+- Wie verlief die Zusammenarbeit?
+- Was würden wir beim nächsten Projekt anders machen?
+
+### Erkenntnisse und Reflexion
+
+Das Produkt funktioniert wie geplant – alle CRUD-Funktionen sind vollständig umgesetzt und getestet. Die Oberfläche ist intuitiv und alle Entitäten lassen sich wie gewünscht verwalten.
+
+Auch der Projektverlauf war strukturiert. Trotz kleiner Herausforderungen (z. B. Fehler beim Verbinden von Frontend und Backend oder JSON-Problemen bei Entitäten) konnten wir alle Probleme eigenständig oder im Team lösen.
+
+Die Zusammenarbeit im Team war durchgehend konstruktiv und respektvoll. Wir haben offen kommuniziert, unsere Stärken eingebracht und flexibel reagiert, wenn Anpassungen notwendig waren.
+
+Für zukünftige Projekte haben wir gelernt:
+- Noch klarer Aufgaben zu trennen
+- Früher Tests durchzuführen
+- Dokumentation parallel zur Umsetzung zu pflegen
+
+---
+
+## ✅ Checkboxen A – Auswerten
+
+**Sind alle Ziele erreicht worden?**  
+✅ Ja, die Anwendung läuft stabil und erfüllt alle geplanten Anforderungen.
+
+**Wurden die Ressourcen, das Material, die Personen, die Zeit optimal eingesetzt?**  
+✅ Ja, alle Ressourcen wurden sinnvoll und effizient genutzt – besonders Postman, GitHub und React/Spring Boot.
+
+**Wo gibt es Verbesserungsideen zum Produkt, zum Prozess, zur Zusammenarbeit?**  
+✅ Frühere Tests und mehr technische Doku würden die Entwicklung noch flüssiger machen.
+
+**Wie war der Umgang im Team? Die eigene Organisation?**  
+✅ Sehr gut – wir haben regelmäßig kommuniziert und uns gegenseitig unterstützt.
+
+**Was machen wir nächstes Mal anders oder besser?**  
+✅ Mehr automatisierte Tests und evtl. kleinere Komponentenstruktur im Frontend.
+
+**Haben wir durch das Projekt etwas gelernt?**  
+✅ Ja, sowohl technische Skills als auch Teamorganisation konnten gestärkt werden.
+
+**Wie werden die Verantwortlichkeiten beim nächsten Mal gehandhabt?**  
+✅ Klare Zuweisung im Voraus mit regelmäßigem Check-in hat sich bewährt und bleibt bestehen.
+
+**Informations- und Wissensmanagement?**  
+✅ Die Nutzung von GitHub und mündlichem Austausch war hilfreich, aber wir werden nächstes Mal Notizen strukturierter erfassen.
+
+**Wer ist über den Abschluss der Arbeit zu informieren?**  
+✅ Die Lehrperson sowie das Projekt-Repository mit vollständiger Dokumentation im Wiki.
 
 
 
