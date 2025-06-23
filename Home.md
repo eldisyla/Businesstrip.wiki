@@ -356,8 +356,13 @@ möchte ich den Gesamtpreis der Reise sehen,
 damit ich sofort weiss, wie viel die Reise kostet (inkl. Hotel & Leistungen).
 
 
+# Skizzen 
 
-
+![Bild (1)](https://github.com/user-attachments/assets/40dd537c-79db-4c40-9d2b-489355e36eca)
+![Bild (2)](https://github.com/user-attachments/assets/893d7ade-6b8d-497f-a935-fb8f570eb8e7)
+![Bild (3)](https://github.com/user-attachments/assets/7ed77d88-e292-4556-b3f5-54ef192ba56d)
+![Bild (4)](https://github.com/user-attachments/assets/cc0c93e7-5aa2-40f4-967d-18cc23e9a0c3)
+![Bild (5)](https://github.com/user-attachments/assets/9b22c670-014b-4c98-8dbd-13d49df5359b)
 
 
 
