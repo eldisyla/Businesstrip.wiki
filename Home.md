@@ -365,10 +365,9 @@ damit ich sofort weiss, wie viel die Reise kostet (inkl. Hotel & Leistungen).
 ![Bild (5)](https://github.com/user-attachments/assets/9b22c670-014b-4c98-8dbd-13d49df5359b)
 
 
+# Infografik
 
-
-
-
+![Bild (6)](https://github.com/user-attachments/assets/e9a522b3-f76c-49ee-ae6a-cb0004deebb0)
 
 
 
