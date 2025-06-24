@@ -212,7 +212,7 @@ Nach der Entscheidungsphase begannen wir mit der konkreten Umsetzung des Projekt
 
 Nachdem die Umsetzung unseres Projekts (Frontend & Backend) weitgehend abgeschlossen war, haben wir die Ergebnisse gezielt überprüft. Ziel war es, Abweichungen vom Plan zu erkennen, die Qualität zu sichern und Verbesserungen vorzunehmen.
 
-### ✅ Qualität und Funktionskontrolle
+### Qualität und Funktionskontrolle
 
 Alle Hauptfunktionen – das Erstellen, Bearbeiten, Löschen und Anzeigen von Kunden, Reisen, Hotels und Leistungen wurden ausführlich getestet:
 
@@ -253,7 +253,7 @@ Nach Abschluss unseres Projekts zur Geschäftsreise-Verwaltung haben wir uns Zei
 - Haben wir unser Ziel erreicht?
 - Wie verlief die Zusammenarbeit?
 - Was würden wir beim nächsten Projekt anders machen?
-### ✅ Projektergebnis
+###  Projektergebnis
 
 Unser Ziel war die Entwicklung einer funktionierenden Webapplikation zur Verwaltung von Geschäftsreisen mit React (Frontend) und Spring Boot (Backend). Dieses Ziel haben wir erreicht:
 
@@ -316,12 +316,6 @@ Insgesamt war das Projekt eine sehr lehrreiche Erfahrung, bei der wir sowohl fac
 
 **Wer ist über den Abschluss der Arbeit zu informieren?**  
 ✅ Die Lehrperson sowie das Projekt-Repository mit vollständiger Dokumentation im Wiki.
-
-
-
-
-
-
 
 # Use Case Stories – BusinessTrips WebApp
 
