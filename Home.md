@@ -59,7 +59,7 @@ Alle nötigen Informationen stammen aus dem Unterricht, Projektunterlagen und ge
 
 Das Hauptziel des Projekts ist die Entwicklung einer funktionalen Webapplikation zur Verwaltung von Business Trips und Meetings. Priorität hat dabei die korrekte Umsetzung aller CRUD-Funktionen, eine benutzerfreundliche Oberfläche und Backend.
 Als Ressourcen stehen uns React, Java Spring Boot, Postman, GitHub und die bereitgestellten Dokumente zur Verfügung. Zusätzlich erhalten wir bei Bedarf Unterstützung von Lehrpersonen.
-Wir arbeiten zu zweit und verwenden Tools wie VS Code, Browser, GitHub und Postman. Die Projektlaufzeit geht bis zum 24.07.2025, was eine realistische Zeitplanung ermöglicht.
+Wir arbeiten zu zweit und verwenden Tools wie VS Code, Intellji, Browser, GitHub und Postman. Die Projektlaufzeit geht bis zum 24.07.2025, was eine realistische Zeitplanung ermöglicht.
 Eine Reservephase ist für den 17.06.2025 eingeplant, um Fehlerbehebungen, Designanpassungen und finale Überprüfungen durchzuführen. 
 
 ## ✅ Checkboxen P-Planen
@@ -80,7 +80,7 @@ Eine Reservephase ist für den 17.06.2025 eingeplant, um Fehlerbehebungen, Desig
 **Material-, Infrastruktur-, Personal- und Zeitbedarf**
 
 - **Material:** Laptop, Internetzugang, GitHub-Konto
-- **Infrastruktur:** VS Code, Browser, Postman, GitHub
+- **Infrastruktur:** VS Code, Intellji, Browser, Postman, GitHub
 - **Personal:** 2 Personen
 - **Zeit:** Bis zum 23.07.2025 (Abgabe)
 
@@ -126,13 +126,13 @@ Alle Entscheidungen basierten auf dem Ziel, möglichst viel zu lernen, die IPERK
   Wir entscheiden gemeinsam im Team und begründen alles mit Aufwand, Wissen und Ziel.
 
 **Halten sich alle an die Vereinbarungen?**  
-  Ja, alle Abmachungen wurden eingehalten.
+  Ja, alle Abmachungen werden eingehalten.
 
 **Ist akzeptiert und kommuniziert, welcher Weg eingeschlagen wird?**  
   Ja, wir haben uns gemeinsam auf React und Spring Boot geeinigt.
 
 **Ist das Argumentarium erstellt und kommuniziert?**  
-  Ja, wir haben unsere Entscheidungen begründet und dokumentiert.
+  Ja, wir haben unsere Entscheidungen erstellt und kommuniziert.
 
 **Welche Kriterien sind für die Entscheidung ausschlaggebend?**  
   Verständlichkeit, technische Umsetzbarkeit und Vorgaben.
